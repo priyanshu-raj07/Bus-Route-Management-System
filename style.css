@@ -1,0 +1,218 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f2f5f9;
+    color: #222;
+    line-height: 1.5;
+}
+
+
+/* ---Header and Navagition---- */
+
+
+header {
+    background-color: rgb(13, 13, 119);
+    color: rgb(235, 229, 229);
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0 4px;
+    font-size: 28px;
+}
+
+header p {
+    margin: 0;
+    color: rgb(205, 194, 194);
+    font-weight: 200;
+}
+
+nav {
+    background: rgb(16, 16, 100);
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: #f2f5f9;
+    text-decoration: none;
+    margin: 0 14px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+
+/* ---------Layout----------- */
+
+
+main {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+section {
+    background: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+}
+
+section h2 {
+    margin-top: 0;
+    color: rgb(3, 3, 73);
+    border-bottom: 2px solid rgb(48, 87, 127);
+    padding-bottom: 6px;
+}
+
+
+/* ---------Dashboard-------- */
+
+
+
+.dashboard {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1;
+    min-width: 160px;
+    text-align: center;
+    padding: 20px;
+    border-radius: 8px;
+    color: #fff;
+}
+
+.card .number {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.card .label {
+    font-size: 14px;
+}
+
+.blue {
+    background: rgb(32, 99, 215);
+}
+
+.green {
+    background: rgb(11, 175, 107);
+}
+
+.orange {
+    background: rgb(157, 157, 4);
+}
+
+.red {
+    background: rgb(177, 7, 7);
+}
+
+
+/* ------Table------- */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid rgb(167, 161, 161);
+    text-align: left;
+
+}
+
+th {
+    background: rgba(6, 43, 89, 0.852);
+    color: rgba(245, 245, 245, 0.962);
+}
+
+
+/* ----Status Label----- */
+
+.status {
+    display: inline-block;
+    padding: 3px 12px;
+    border-radius: 12px;
+    color: #fff;
+    font-size: 13px;
+    font-weight: bold;
+
+}
+
+.active {
+    background: rgb(6, 134, 138);
+    border-radius: 14px;
+    padding: 3px 12px;
+}
+
+.delayed {
+    background: rgba(213, 159, 9, 0.963);
+}
+
+.cancelled {
+    background: rgb(203, 9, 9);
+    border-radius: 14px;
+    padding: 3px 12px;
+}
+
+/* --------- Form -------- */
+
+
+form label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+form input, form select, form textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 4px;
+    border: 1px solid grey;
+    border-radius: 4px;
+    font-size: 15px;
+}
+
+form button {
+    margin-top: 16px;
+    padding: 10px 24px;
+    background: rgba(5, 81, 195, 0.951);
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+form button :hover {
+    background: #457b9d;
+}
+
+.note {
+    font-size: 13px;
+    color: red;
+}
+
+/* ----Footer------ */
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: rgb(8, 94, 187);
+    color: aliceblue;
+    font-size: 14px;
+}

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bus Route Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- 1.Headind and navigation links -->
+    <header>
+        <h1>Bus Route Management System</h1>
+        <p>View, add and track city bus routes</p>
+    </header>
+
+    <nav>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#routes">Routes</a>
+        <a href="#add-route">Add Route</a>
+        <a href="#map">Route Map</a>
+    </nav>
+
+    <main>
+        <!-- 2.Dashboard -->
+
+        <section id="dashboard">
+            <h2>Dashboard</h2>
+
+            <div class="card blue">
+                <div class="number">4</div>
+                <div class="label">Total Routes</div>
+            </div>
+
+            <div class="card green">
+                <div class="number">16</div>
+                <div class="label">Total Stops</div>
+            </div>
+
+            <div class="card orange">
+                <div class="number">1</div>
+                <div class="label">Delayed Routes</div>
+            </div>
+
+            <div class="card red">
+                <div class="number">1</div>
+                <div class="label">cancelled Routes</div>
+            </div>
+
+        </section>
+
+
+        <section id="routes">
+            <h2>Routes Details</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Route No.</th>
+                        <th>Route Name</th>
+                        <th>Stops</th>
+                        <th>Departure Times</th>
+                        <th>Status</th>
+                        <th></th>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>R101</td>
+                        <td>Phagwara Bus stand to LPU Main Gate</td>
+                        <td>Sondhi Chowk / GT Road Flyover, Vishal Mega Mart, LPU Main Gate</td>
+                        <td>06:00,08:00,17:00</td>
+                        <td>
+                            <span class="Status active">Active</span>
+                        </td>
+                    </tr>
+
+                    <tr>
+
+                        <td>R102</td>
+                        <td>Old Town to Tech Park</td>
+                        <td>Old Town, Lake View, City Mall, Tech Park</td>
+                        <td>07:15, 09:45</td>
+                        <td>
+                            <span class="status active">Active</span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>R103</td>
+                        <td>Railway Station to Beach</td>
+                        <td>Railway Station, Fort Gate, Old Bridge, Beach</td>
+                        <td>10:00, 14:00, 18:30</td>
+                        <td>
+                            <span class="status delayed">delayed</span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>R104</td>
+                        <td>Hill top to Campus</td>
+                        <td>Hill Top, Park Street, Campus</td>
+                        <td>18:00, 16:00</td>
+                        <td>
+                            <span class="cancelled">cancelled</span>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+
+        <!-- Form for entering new route datails -->
+
+        <section id="add-route">
+            <h2>Add New Route</h2>
+            <form action="#" method="post">
+                <label for="routeNo">Route Number</label>
+                <input type="text" id="routeNo" name="routeNo" placeholder="e.g. Bus Stand to Stadium" required>
+                <label for="stops">Stops (Seperated by commas)</label>
+                <textarea id="stops" name="stops" rows="3" placeholder="e.g. Bus Stand, Main Road, Stadium,"
+                    required></textarea>
+                <label for="departure">Departure Time</label>
+                <input type="time" id="departure" name="departure" required>
+                <label for="status">Route Status</label>
+                <select id="status" name="status">
+                    <option value="Active">Active</option>
+                    <option value="Delayed">Delayed</option>
+                    <option value="cancelled">cancelled</option>
+                </select>
+
+                <button type="submit">Add Route</button>
+
+            </form>
+        </section>
+    </main>
+
+    <footer>Bus Route Management Project © 2026</footer>
+</body>
+
+</html>
